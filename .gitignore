@@ -1,0 +1,76 @@
+ 
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PyTorch model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.txt
+per_file_h5/
+checkpoints/
+saved_models/
+models/*.pth
+logs/
+
+# HDF5 data files (large dataset files)
+*.h5
+*.hdf5
+data/processed/
+data/raw/
+
+
+# LiDAR data files (if large)
+*.las
+*.laz
+*.pcd
+*.ply
+
+# Logs and outputs
+*.log
+logs/
+outputs/
+runs/
+tensorboard/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
