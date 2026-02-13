@@ -1,0 +1,5479 @@
+{
+  "config": {
+    "input": "E:\\NT298\\OUTPUT\\ALC-ADR-2C-0138",
+    "output": "D:\\model\\new\\processed_data\\per_file_h5",
+    "scales": [
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "voxel_size": 0.25,
+    "workers": 4,
+    "threads_per_worker": 5
+  },
+  "summary": {
+    "ok": 419,
+    "skipped": 0,
+    "failed": 0,
+    "tiles": 5454,
+    "class_counts": [
+      170224810,
+      63761489,
+      55652908,
+      124653123,
+      24559725
+    ],
+    "total_seconds": 27649
+  },
+  "results": [
+    {
+      "file": "ALC-ADR-2_000014.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        482939,
+        217374,
+        244042,
+        622627,
+        339016
+      ],
+      "time_seconds": 927.5
+    },
+    {
+      "file": "ALC-ADR-2_000020.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        521104,
+        118491,
+        214930,
+        638945,
+        352548
+      ],
+      "time_seconds": 399.1
+    },
+    {
+      "file": "ALC-ADR-2_000026.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        39415,
+        24282,
+        62737,
+        202821,
+        128155
+      ],
+      "time_seconds": 73.6
+    },
+    {
+      "file": "ALC-ADR-2_000027.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        74721,
+        21417,
+        82952,
+        336560,
+        25448
+      ],
+      "time_seconds": 206.8
+    },
+    {
+      "file": "ALC-ADR-2_000029.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        934382,
+        160467,
+        422353,
+        322388,
+        0
+      ],
+      "time_seconds": 1162.9
+    },
+    {
+      "file": "ALC-ADR-2_000030.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        891705,
+        123396,
+        172177,
+        327898,
+        0
+      ],
+      "time_seconds": 369.8
+    },
+    {
+      "file": "ALC-ADR-2_000032.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        300874,
+        264075,
+        316123,
+        422803,
+        322399
+      ],
+      "time_seconds": 1147.8
+    },
+    {
+      "file": "ALC-ADR-2_000035.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        173745,
+        126938,
+        226169,
+        596674,
+        292684
+      ],
+      "time_seconds": 721.2
+    },
+    {
+      "file": "ALC-ADR-2_000036.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        373641,
+        366761,
+        294449,
+        593147,
+        38469
+      ],
+      "time_seconds": 1479.8
+    },
+    {
+      "file": "ALC-ADR-2_000037.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        225884,
+        110872,
+        203556,
+        729881,
+        20340
+      ],
+      "time_seconds": 978.7
+    },
+    {
+      "file": "ALC-ADR-2_000039.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        434261,
+        163767,
+        153642,
+        1236901,
+        89233
+      ],
+      "time_seconds": 1216.7
+    },
+    {
+      "file": "ALC-ADR-2_000040.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        744,
+        1907,
+        537,
+        3818,
+        0
+      ],
+      "time_seconds": 1.0
+    },
+    {
+      "file": "ALC-ADR-2_000041.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        108234,
+        100331,
+        159245,
+        531372,
+        45691
+      ],
+      "time_seconds": 835.3
+    },
+    {
+      "file": "ALC-ADR-2_000042.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        200005,
+        671938,
+        583669,
+        674728,
+        0
+      ],
+      "time_seconds": 1340.6
+    },
+    {
+      "file": "ALC-ADR-2_000043.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        96912,
+        598070,
+        181340,
+        6784,
+        0
+      ],
+      "time_seconds": 330.0
+    },
+    {
+      "file": "ALC-ADR-2_000048.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        5520,
+        6784,
+        2364,
+        41445,
+        0
+      ],
+      "time_seconds": 6.0
+    },
+    {
+      "file": "ALC-ADR-2_000049.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        307530,
+        1248193,
+        313670,
+        30553,
+        0
+      ],
+      "time_seconds": 655.9
+    },
+    {
+      "file": "ALC-ADR-2_000050.laz",
+      "status": "OK",
+      "tiles": 17,
+      "class_counts": [
+        37359,
+        122929,
+        323303,
+        1092899,
+        0
+      ],
+      "time_seconds": 912.8
+    },
+    {
+      "file": "ALC-ADR-2_000051.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        31327,
+        192098,
+        242880,
+        577273,
+        0
+      ],
+      "time_seconds": 817.1
+    },
+    {
+      "file": "ALC-ADR-2_000052.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        2025,
+        2588,
+        3184,
+        67000,
+        0
+      ],
+      "time_seconds": 8.9
+    },
+    {
+      "file": "ALC-ADR-2_000053.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        40200,
+        106162,
+        279620,
+        1664101,
+        0
+      ],
+      "time_seconds": 1516.9
+    },
+    {
+      "file": "ALC-ADR-2_000054.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        1744,
+        1899,
+        5473,
+        85053,
+        0
+      ],
+      "time_seconds": 12.5
+    },
+    {
+      "file": "ALC-ADR-2_000055.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        7121,
+        11929,
+        25609,
+        313520,
+        0
+      ],
+      "time_seconds": 41.4
+    },
+    {
+      "file": "ALC-ADR-2_000056.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        33060,
+        36890,
+        86660,
+        1211535,
+        0
+      ],
+      "time_seconds": 176.6
+    },
+    {
+      "file": "ALC-ADR-2_000057.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        9594,
+        11939,
+        49343,
+        695275,
+        0
+      ],
+      "time_seconds": 143.5
+    },
+    {
+      "file": "ALC-ADR-2_000058.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        142617,
+        568796,
+        359277,
+        961728,
+        0
+      ],
+      "time_seconds": 1219.0
+    },
+    {
+      "file": "ALC-ADR-2_000059.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        52541,
+        85409,
+        232198,
+        1913643,
+        0
+      ],
+      "time_seconds": 1184.8
+    },
+    {
+      "file": "ALC-ADR-2_000060.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        278996,
+        393437,
+        231357,
+        815416,
+        0
+      ],
+      "time_seconds": 559.1
+    },
+    {
+      "file": "ALC-ADR-2_000061.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        153928,
+        331626,
+        28294,
+        5195,
+        0
+      ],
+      "time_seconds": 140.3
+    },
+    {
+      "file": "ALC-ADR-2_000062.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        29263,
+        36545,
+        131272,
+        1336865,
+        0
+      ],
+      "time_seconds": 337.6
+    },
+    {
+      "file": "ALC-ADR-2_000063.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        13719,
+        102901,
+        50637,
+        4997,
+        0
+      ],
+      "time_seconds": 46.4
+    },
+    {
+      "file": "ALC-ADR-2_000064.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        847,
+        1138,
+        6404,
+        50478,
+        0
+      ],
+      "time_seconds": 13.0
+    },
+    {
+      "file": "ALC-ADR-2_000065.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        78127,
+        154036,
+        299934,
+        1229893,
+        0
+      ],
+      "time_seconds": 1578.8
+    },
+    {
+      "file": "ALC-ADR-2_000067.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        1243,
+        858,
+        986,
+        50246,
+        0
+      ],
+      "time_seconds": 2.7
+    },
+    {
+      "file": "ALC-ADR-2_000068.laz",
+      "status": "OK",
+      "tiles": 14,
+      "class_counts": [
+        50696,
+        231728,
+        300184,
+        643434,
+        0
+      ],
+      "time_seconds": 1236.0
+    },
+    {
+      "file": "ALC-ADR-2_000069.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        251247,
+        1393690,
+        312851,
+        486723,
+        0
+      ],
+      "time_seconds": 1866.3
+    },
+    {
+      "file": "ALC-ADR-2_000070.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        2179,
+        5620,
+        6678,
+        7660,
+        0
+      ],
+      "time_seconds": 4.2
+    },
+    {
+      "file": "ALC-ADR-2_000071.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        104524,
+        264261,
+        215422,
+        525549,
+        0
+      ],
+      "time_seconds": 1035.3
+    },
+    {
+      "file": "ALC-ADR-2_000072.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        76632,
+        145192,
+        250200,
+        881304,
+        0
+      ],
+      "time_seconds": 1471.7
+    },
+    {
+      "file": "ALC-ADR-2_000075.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        392166,
+        329923,
+        339481,
+        1172205,
+        29538
+      ],
+      "time_seconds": 982.3
+    },
+    {
+      "file": "ALC-ADR-2_000076.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        83431,
+        162365,
+        149431,
+        660291,
+        7244
+      ],
+      "time_seconds": 459.2
+    },
+    {
+      "file": "ALC-ADR-2_000078.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        15752,
+        5324,
+        15136,
+        16522,
+        17194
+      ],
+      "time_seconds": 6.1
+    },
+    {
+      "file": "ALC-ADR-2_000079.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        149386,
+        153591,
+        320566,
+        879091,
+        4567
+      ],
+      "time_seconds": 764.1
+    },
+    {
+      "file": "ALC-ADR-2_000080.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        422661,
+        342034,
+        404291,
+        978175,
+        24368
+      ],
+      "time_seconds": 1254.3
+    },
+    {
+      "file": "ALC-ADR-2_000081.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        19353,
+        15539,
+        21706,
+        143402,
+        0
+      ],
+      "time_seconds": 77.0
+    },
+    {
+      "file": "ALC-ADR-2_000082.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        131295,
+        27782,
+        38220,
+        609498,
+        10290
+      ],
+      "time_seconds": 353.8
+    },
+    {
+      "file": "ALC-ADR-2_000084.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        120360,
+        225515,
+        305896,
+        1154587,
+        0
+      ],
+      "time_seconds": 1396.1
+    },
+    {
+      "file": "ALC-ADR-2_000085.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        310413,
+        186951,
+        330640,
+        948842,
+        359353
+      ],
+      "time_seconds": 987.3
+    },
+    {
+      "file": "ALC-ADR-2_000086.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        53942,
+        26335,
+        81794,
+        42088,
+        105225
+      ],
+      "time_seconds": 33.3
+    },
+    {
+      "file": "ALC-ADR-2_000087.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        136511,
+        76262,
+        107779,
+        153104,
+        30566
+      ],
+      "time_seconds": 179.4
+    },
+    {
+      "file": "ALC-ADR-2_000088.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        518483,
+        237564,
+        370596,
+        466870,
+        300685
+      ],
+      "time_seconds": 1003.1
+    },
+    {
+      "file": "ALC-ADR-2_000090.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        265833,
+        337428,
+        431844,
+        1135410,
+        8480
+      ],
+      "time_seconds": 1566.6
+    },
+    {
+      "file": "ALC-ADR-2_000092.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        150360,
+        131879,
+        280375,
+        1524992,
+        93004
+      ],
+      "time_seconds": 2389.6
+    },
+    {
+      "file": "ALC-ADR-2_000093.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        14380,
+        72,
+        816,
+        12098,
+        0
+      ],
+      "time_seconds": 2.1
+    },
+    {
+      "file": "ALC-ADR-2_000094.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        574629,
+        210274,
+        272152,
+        950749,
+        28372
+      ],
+      "time_seconds": 563.1
+    },
+    {
+      "file": "ALC-ADR-2_000095.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        11054,
+        46563,
+        189350,
+        53033,
+        0
+      ],
+      "time_seconds": 34.8
+    },
+    {
+      "file": "ALC-ADR-2_000096.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        654521,
+        190661,
+        167500,
+        222659,
+        31535
+      ],
+      "time_seconds": 159.0
+    },
+    {
+      "file": "ALC-ADR-2_000098.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        98379,
+        225305,
+        259260,
+        1478420,
+        0
+      ],
+      "time_seconds": 720.0
+    },
+    {
+      "file": "ALC-ADR-2_000099.laz",
+      "status": "OK",
+      "tiles": 9,
+      "class_counts": [
+        91448,
+        126633,
+        50034,
+        452247,
+        0
+      ],
+      "time_seconds": 179.0
+    },
+    {
+      "file": "ALC-ADR-2_000100.laz",
+      "status": "OK",
+      "tiles": 17,
+      "class_counts": [
+        71722,
+        92333,
+        127648,
+        1145400,
+        0
+      ],
+      "time_seconds": 408.3
+    },
+    {
+      "file": "ALC-ADR-2_000101.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        350742,
+        1086538,
+        186330,
+        427628,
+        0
+      ],
+      "time_seconds": 638.0
+    },
+    {
+      "file": "ALC-ADR-2_000102.laz",
+      "status": "OK",
+      "tiles": 4,
+      "class_counts": [
+        18798,
+        7288,
+        6018,
+        181719,
+        0
+      ],
+      "time_seconds": 59.1
+    },
+    {
+      "file": "ALC-ADR-2_000104.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        378981,
+        94103,
+        79907,
+        336189,
+        16159
+      ],
+      "time_seconds": 186.7
+    },
+    {
+      "file": "ALC-ADR-2_000105.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        986,
+        967,
+        743,
+        1,
+        0
+      ],
+      "time_seconds": 0.5
+    },
+    {
+      "file": "ALC-ADR-2_000106.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        187883,
+        702133,
+        531224,
+        343555,
+        614
+      ],
+      "time_seconds": 971.6
+    },
+    {
+      "file": "ALC-ADR-2_000107.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        33886,
+        34236,
+        31953,
+        605057,
+        0
+      ],
+      "time_seconds": 267.8
+    },
+    {
+      "file": "ALC-ADR-2_000108.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        93296,
+        29741,
+        22342,
+        310747,
+        29260
+      ],
+      "time_seconds": 89.8
+    },
+    {
+      "file": "ALC-ADR-2_000109.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        193628,
+        169806,
+        248258,
+        1268852,
+        37728
+      ],
+      "time_seconds": 1189.5
+    },
+    {
+      "file": "ALC-ADR-2_000112.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        232640,
+        172063,
+        151285,
+        1640182,
+        64346
+      ],
+      "time_seconds": 1184.1
+    },
+    {
+      "file": "ALC-ADR-2_000113.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        480977,
+        572667,
+        239408,
+        169464,
+        0
+      ],
+      "time_seconds": 477.8
+    },
+    {
+      "file": "ALC-ADR-2_000114.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        41,
+        13,
+        45,
+        2055,
+        0
+      ],
+      "time_seconds": 0.2
+    },
+    {
+      "file": "ALC-ADR-2_000115.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        363809,
+        299472,
+        103784,
+        159063,
+        0
+      ],
+      "time_seconds": 258.4
+    },
+    {
+      "file": "ALC-ADR-2_000116.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        13891,
+        6581,
+        13456,
+        171119,
+        922
+      ],
+      "time_seconds": 70.6
+    },
+    {
+      "file": "ALC-ADR-2_000117.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        874858,
+        187694,
+        270531,
+        569819,
+        36295
+      ],
+      "time_seconds": 580.2
+    },
+    {
+      "file": "ALC-ADR-2_000119.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        388510,
+        661416,
+        338635,
+        718285,
+        65179
+      ],
+      "time_seconds": 680.9
+    },
+    {
+      "file": "ALC-ADR-2_000120.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        300225,
+        97831,
+        146818,
+        397888,
+        397762
+      ],
+      "time_seconds": 311.8
+    },
+    {
+      "file": "ALC-ADR-2_000121.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        5559,
+        19220,
+        30641,
+        14598,
+        0
+      ],
+      "time_seconds": 5.1
+    },
+    {
+      "file": "ALC-ADR-2_000122.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        308144,
+        118932,
+        110022,
+        129633,
+        313202
+      ],
+      "time_seconds": 106.2
+    },
+    {
+      "file": "ALC-ADR-2_000123.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        19765,
+        3753,
+        6097,
+        7578,
+        20299
+      ],
+      "time_seconds": 4.3
+    },
+    {
+      "file": "ALC-ADR-2_000124.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        583328,
+        136147,
+        197292,
+        362080,
+        658377
+      ],
+      "time_seconds": 198.8
+    },
+    {
+      "file": "ALC-ADR-2_000126.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        469761,
+        216601,
+        271408,
+        566817,
+        478974
+      ],
+      "time_seconds": 553.0
+    },
+    {
+      "file": "ALC-ADR-2_000127.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        766,
+        107,
+        428,
+        5435,
+        0
+      ],
+      "time_seconds": 0.5
+    },
+    {
+      "file": "ALC-ADR-2_000128.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        42243,
+        8811,
+        12046,
+        42971,
+        76653
+      ],
+      "time_seconds": 9.7
+    },
+    {
+      "file": "ALC-ADR-2_000129.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        443643,
+        93107,
+        122580,
+        472262,
+        627250
+      ],
+      "time_seconds": 162.4
+    },
+    {
+      "file": "ALC-ADR-2_000130.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        719997,
+        88130,
+        66513,
+        254280,
+        360795
+      ],
+      "time_seconds": 132.6
+    },
+    {
+      "file": "ALC-ADR-2_000131.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        409258,
+        256875,
+        247270,
+        182207,
+        104390
+      ],
+      "time_seconds": 270.4
+    },
+    {
+      "file": "ALC-ADR-2_000132.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        755870,
+        38726,
+        186740,
+        87168,
+        0
+      ],
+      "time_seconds": 220.4
+    },
+    {
+      "file": "ALC-ADR-2_000134.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        248245,
+        13183,
+        19495,
+        131664,
+        86816
+      ],
+      "time_seconds": 30.3
+    },
+    {
+      "file": "ALC-ADR-2_000135.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        1050575,
+        114799,
+        25237,
+        9389,
+        0
+      ],
+      "time_seconds": 139.1
+    },
+    {
+      "file": "ALC-ADR-2_000136.laz",
+      "status": "OK",
+      "tiles": 9,
+      "class_counts": [
+        263412,
+        84659,
+        85230,
+        184927,
+        0
+      ],
+      "time_seconds": 101.2
+    },
+    {
+      "file": "ALC-ADR-2_000137.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        329572,
+        156310,
+        81691,
+        204479,
+        254367
+      ],
+      "time_seconds": 111.6
+    },
+    {
+      "file": "ALC-ADR-2_000138.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        887356,
+        75430,
+        128856,
+        108358,
+        0
+      ],
+      "time_seconds": 172.7
+    },
+    {
+      "file": "ALC-ADR-2_000139.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        320518,
+        216308,
+        179219,
+        483955,
+        0
+      ],
+      "time_seconds": 422.6
+    },
+    {
+      "file": "ALC-ADR-2_000140.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        397237,
+        72889,
+        83379,
+        381180,
+        0
+      ],
+      "time_seconds": 242.3
+    },
+    {
+      "file": "ALC-ADR-2_000141.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        320323,
+        106134,
+        147422,
+        601108,
+        558846
+      ],
+      "time_seconds": 489.5
+    },
+    {
+      "file": "ALC-ADR-2_000142.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        91273,
+        31559,
+        47390,
+        140614,
+        101870
+      ],
+      "time_seconds": 86.7
+    },
+    {
+      "file": "ALC-ADR-2_000143.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        250784,
+        100840,
+        141777,
+        1126892,
+        327015
+      ],
+      "time_seconds": 1098.5
+    },
+    {
+      "file": "ALC-ADR-2_000144.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        1062,
+        41,
+        75,
+        0,
+        1331
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000145.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        215273,
+        381847,
+        327058,
+        857811,
+        0
+      ],
+      "time_seconds": 1306.9
+    },
+    {
+      "file": "ALC-ADR-2_000146.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        494762,
+        127579,
+        170924,
+        579224,
+        391353
+      ],
+      "time_seconds": 443.6
+    },
+    {
+      "file": "ALC-ADR-2_000148.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        222863,
+        227312,
+        349014,
+        725002,
+        280592
+      ],
+      "time_seconds": 473.4
+    },
+    {
+      "file": "ALC-ADR-2_000149.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        455475,
+        599088,
+        480602,
+        245005,
+        0
+      ],
+      "time_seconds": 414.1
+    },
+    {
+      "file": "ALC-ADR-2_000151.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        45509,
+        56278,
+        25090,
+        4854,
+        0
+      ],
+      "time_seconds": 9.4
+    },
+    {
+      "file": "ALC-ADR-2_000152.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        589117,
+        284216,
+        293703,
+        298759,
+        100450
+      ],
+      "time_seconds": 313.9
+    },
+    {
+      "file": "ALC-ADR-2_000153.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        292399,
+        382218,
+        169435,
+        355948,
+        0
+      ],
+      "time_seconds": 337.7
+    },
+    {
+      "file": "ALC-ADR-2_000154.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        117331,
+        207168,
+        182133,
+        52625,
+        3038
+      ],
+      "time_seconds": 68.5
+    },
+    {
+      "file": "ALC-ADR-2_000155.laz",
+      "status": "OK",
+      "tiles": 9,
+      "class_counts": [
+        179036,
+        289653,
+        135653,
+        37367,
+        0
+      ],
+      "time_seconds": 141.2
+    },
+    {
+      "file": "ALC-ADR-2_000156.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        417983,
+        82008,
+        113994,
+        560046,
+        0
+      ],
+      "time_seconds": 258.8
+    },
+    {
+      "file": "ALC-ADR-2_000157.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        169295,
+        130665,
+        265325,
+        626394,
+        8321
+      ],
+      "time_seconds": 240.1
+    },
+    {
+      "file": "ALC-ADR-2_000158.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        164133,
+        61503,
+        92557,
+        605968,
+        0
+      ],
+      "time_seconds": 406.0
+    },
+    {
+      "file": "ALC-ADR-2_000159.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        102449,
+        91914,
+        127406,
+        547287,
+        0
+      ],
+      "time_seconds": 249.0
+    },
+    {
+      "file": "ALC-ADR-2_000160.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        608559,
+        204231,
+        356946,
+        6388,
+        0
+      ],
+      "time_seconds": 223.2
+    },
+    {
+      "file": "ALC-ADR-2_000161.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        460464,
+        215644,
+        124441,
+        285247,
+        67355
+      ],
+      "time_seconds": 184.1
+    },
+    {
+      "file": "ALC-ADR-2_000162.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        683146,
+        99404,
+        80362,
+        128579,
+        120108
+      ],
+      "time_seconds": 87.5
+    },
+    {
+      "file": "ALC-ADR-2_000163.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        551251,
+        86768,
+        45617,
+        311028,
+        103334
+      ],
+      "time_seconds": 97.7
+    },
+    {
+      "file": "ALC-ADR-2_000164.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        349971,
+        51352,
+        65882,
+        407064,
+        20420
+      ],
+      "time_seconds": 166.7
+    },
+    {
+      "file": "ALC-ADR-2_000165.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        416009,
+        70487,
+        150772,
+        208034,
+        48863
+      ],
+      "time_seconds": 103.7
+    },
+    {
+      "file": "ALC-ADR-2_000166.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        498115,
+        42627,
+        83093,
+        378324,
+        11690
+      ],
+      "time_seconds": 153.0
+    },
+    {
+      "file": "ALC-ADR-2_000167.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        651978,
+        73848,
+        59674,
+        164122,
+        58340
+      ],
+      "time_seconds": 82.7
+    },
+    {
+      "file": "ALC-ADR-2_000168.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        274233,
+        299091,
+        198903,
+        320895,
+        8607
+      ],
+      "time_seconds": 183.4
+    },
+    {
+      "file": "ALC-ADR-2_000169.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        477178,
+        55518,
+        109378,
+        282870,
+        55546
+      ],
+      "time_seconds": 101.0
+    },
+    {
+      "file": "ALC-ADR-2_000170.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        344999,
+        121156,
+        266729,
+        366510,
+        25533
+      ],
+      "time_seconds": 225.4
+    },
+    {
+      "file": "ALC-ADR-2_000171.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        484941,
+        277825,
+        147060,
+        124562,
+        20464
+      ],
+      "time_seconds": 109.5
+    },
+    {
+      "file": "ALC-ADR-2_000172.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        402595,
+        230756,
+        232241,
+        157326,
+        22250
+      ],
+      "time_seconds": 180.5
+    },
+    {
+      "file": "ALC-ADR-2_000173.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        296184,
+        196142,
+        250112,
+        362103,
+        11735
+      ],
+      "time_seconds": 211.8
+    },
+    {
+      "file": "ALC-ADR-2_000174.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        612250,
+        147588,
+        81511,
+        278193,
+        10623
+      ],
+      "time_seconds": 168.7
+    },
+    {
+      "file": "ALC-ADR-2_000175.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        452115,
+        169312,
+        345448,
+        23418,
+        5201
+      ],
+      "time_seconds": 99.5
+    },
+    {
+      "file": "ALC-ADR-2_000176.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        452156,
+        144973,
+        256329,
+        15484,
+        3871
+      ],
+      "time_seconds": 130.2
+    },
+    {
+      "file": "ALC-ADR-2_000177.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        505642,
+        261035,
+        381033,
+        5677,
+        0
+      ],
+      "time_seconds": 166.1
+    },
+    {
+      "file": "ALC-ADR-2_000178.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        620769,
+        81180,
+        75591,
+        5,
+        0
+      ],
+      "time_seconds": 86.2
+    },
+    {
+      "file": "ALC-ADR-2_000179.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        370263,
+        51935,
+        233177,
+        58522,
+        0
+      ],
+      "time_seconds": 110.2
+    },
+    {
+      "file": "ALC-ADR-2_000180.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        972683,
+        92416,
+        113044,
+        1597,
+        0
+      ],
+      "time_seconds": 137.4
+    },
+    {
+      "file": "ALC-ADR-2_000181.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        704530,
+        255864,
+        202614,
+        10133,
+        0
+      ],
+      "time_seconds": 144.0
+    },
+    {
+      "file": "ALC-ADR-2_000182.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        251026,
+        85903,
+        276449,
+        45495,
+        0
+      ],
+      "time_seconds": 136.1
+    },
+    {
+      "file": "ALC-ADR-2_000183.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        385902,
+        113340,
+        91745,
+        9013,
+        0
+      ],
+      "time_seconds": 62.6
+    },
+    {
+      "file": "ALC-ADR-2_000184.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        424755,
+        200139,
+        344031,
+        141973,
+        62318
+      ],
+      "time_seconds": 252.4
+    },
+    {
+      "file": "ALC-ADR-2_000185.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        421983,
+        200821,
+        459825,
+        79428,
+        23721
+      ],
+      "time_seconds": 214.2
+    },
+    {
+      "file": "ALC-ADR-2_000186.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        107057,
+        283157,
+        155091,
+        47379,
+        7316
+      ],
+      "time_seconds": 97.7
+    },
+    {
+      "file": "ALC-ADR-2_000187.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        158645,
+        38978,
+        64600,
+        337777,
+        0
+      ],
+      "time_seconds": 193.8
+    },
+    {
+      "file": "ALC-ADR-2_000188.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        237374,
+        317800,
+        464154,
+        180672,
+        0
+      ],
+      "time_seconds": 311.8
+    },
+    {
+      "file": "ALC-ADR-2_000189.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        211716,
+        53182,
+        279049,
+        656053,
+        0
+      ],
+      "time_seconds": 433.8
+    },
+    {
+      "file": "ALC-ADR-2_000190.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        299260,
+        32642,
+        86781,
+        181317,
+        0
+      ],
+      "time_seconds": 181.5
+    },
+    {
+      "file": "ALC-ADR-2_000191.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        221627,
+        51322,
+        119459,
+        185600,
+        10115
+      ],
+      "time_seconds": 107.1
+    },
+    {
+      "file": "ALC-ADR-2_000192.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        461037,
+        47238,
+        159519,
+        532206,
+        0
+      ],
+      "time_seconds": 278.8
+    },
+    {
+      "file": "ALC-ADR-2_000193.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        493465,
+        157404,
+        174133,
+        347021,
+        10257
+      ],
+      "time_seconds": 226.1
+    },
+    {
+      "file": "ALC-ADR-2_000194.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        28342,
+        62518,
+        205208,
+        303932,
+        0
+      ],
+      "time_seconds": 216.7
+    },
+    {
+      "file": "ALC-ADR-2_000195.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        14966,
+        13614,
+        50580,
+        520840,
+        0
+      ],
+      "time_seconds": 188.4
+    },
+    {
+      "file": "ALC-ADR-2_000196.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        36314,
+        51937,
+        250424,
+        861325,
+        0
+      ],
+      "time_seconds": 613.9
+    },
+    {
+      "file": "ALC-ADR-2_000197.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        30208,
+        27136,
+        93421,
+        1049235,
+        0
+      ],
+      "time_seconds": 585.5
+    },
+    {
+      "file": "ALC-ADR-2_000198.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        78085,
+        124373,
+        77818,
+        319724,
+        0
+      ],
+      "time_seconds": 352.0
+    },
+    {
+      "file": "ALC-ADR-2_000199.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        258763,
+        216592,
+        202410,
+        522235,
+        0
+      ],
+      "time_seconds": 554.9
+    },
+    {
+      "file": "ALC-ADR-2_000200.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        173274,
+        331964,
+        215527,
+        431357,
+        0
+      ],
+      "time_seconds": 270.3
+    },
+    {
+      "file": "ALC-ADR-2_000201.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        269949,
+        374278,
+        179483,
+        258382,
+        0
+      ],
+      "time_seconds": 206.5
+    },
+    {
+      "file": "ALC-ADR-2_000202.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        435689,
+        647692,
+        166940,
+        390202,
+        0
+      ],
+      "time_seconds": 405.0
+    },
+    {
+      "file": "ALC-ADR-2_000203.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        218139,
+        360942,
+        419678,
+        798978,
+        2263
+      ],
+      "time_seconds": 1200.5
+    },
+    {
+      "file": "ALC-ADR-2_000204.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        355121,
+        319323,
+        271928,
+        646702,
+        44412
+      ],
+      "time_seconds": 347.6
+    },
+    {
+      "file": "ALC-ADR-2_000205.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        127083,
+        126358,
+        53065,
+        91062,
+        0
+      ],
+      "time_seconds": 52.2
+    },
+    {
+      "file": "ALC-ADR-2_000206.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        1194,
+        11900,
+        58,
+        0,
+        0
+      ],
+      "time_seconds": 0.8
+    },
+    {
+      "file": "ALC-ADR-2_000210.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        1299073,
+        202118,
+        42719,
+        154666,
+        0
+      ],
+      "time_seconds": 132.9
+    },
+    {
+      "file": "ALC-ADR-2_000211.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        560302,
+        608351,
+        328975,
+        302372,
+        0
+      ],
+      "time_seconds": 368.8
+    },
+    {
+      "file": "ALC-ADR-2_000212.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        805151,
+        285697,
+        204644,
+        465980,
+        31620
+      ],
+      "time_seconds": 236.1
+    },
+    {
+      "file": "ALC-ADR-2_000213.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        1157166,
+        263664,
+        55459,
+        192838,
+        7313
+      ],
+      "time_seconds": 141.8
+    },
+    {
+      "file": "ALC-ADR-2_000214.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        77699,
+        11513,
+        17898,
+        20906,
+        9298
+      ],
+      "time_seconds": 7.6
+    },
+    {
+      "file": "ALC-ADR-2_000215.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        700313,
+        185324,
+        29364,
+        154223,
+        15913
+      ],
+      "time_seconds": 79.0
+    },
+    {
+      "file": "ALC-ADR-2_000217.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        345240,
+        117389,
+        5918,
+        6130,
+        0
+      ],
+      "time_seconds": 25.9
+    },
+    {
+      "file": "ALC-ADR-2_000218.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        353754,
+        168925,
+        10495,
+        95683,
+        5826
+      ],
+      "time_seconds": 51.1
+    },
+    {
+      "file": "ALC-ADR-2_000219.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        936065,
+        182607,
+        16904,
+        78729,
+        0
+      ],
+      "time_seconds": 85.8
+    },
+    {
+      "file": "ALC-ADR-2_000220.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        6031,
+        362,
+        1,
+        0,
+        0
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000222.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        560849,
+        323194,
+        508169,
+        401702,
+        0
+      ],
+      "time_seconds": 375.9
+    },
+    {
+      "file": "ALC-ADR-2_000223.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        170473,
+        296314,
+        480396,
+        1095825,
+        46139
+      ],
+      "time_seconds": 857.2
+    },
+    {
+      "file": "ALC-ADR-2_000225.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        62060,
+        77732,
+        202585,
+        1828677,
+        0
+      ],
+      "time_seconds": 1453.9
+    },
+    {
+      "file": "ALC-ADR-2_000227.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        33063,
+        51845,
+        239731,
+        1418395,
+        0
+      ],
+      "time_seconds": 1195.5
+    },
+    {
+      "file": "ALC-ADR-2_000229.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        10388,
+        16078,
+        38950,
+        521550,
+        0
+      ],
+      "time_seconds": 218.5
+    },
+    {
+      "file": "ALC-ADR-2_000231.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        213822,
+        109343,
+        293910,
+        581943,
+        982
+      ],
+      "time_seconds": 803.3
+    },
+    {
+      "file": "ALC-ADR-2_000232.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        640126,
+        357552,
+        117495,
+        52503,
+        0
+      ],
+      "time_seconds": 259.1
+    },
+    {
+      "file": "ALC-ADR-2_000233.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        552845,
+        252648,
+        142176,
+        169575,
+        0
+      ],
+      "time_seconds": 188.6
+    },
+    {
+      "file": "ALC-ADR-2_000234.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        251835,
+        80507,
+        173988,
+        583376,
+        0
+      ],
+      "time_seconds": 471.0
+    },
+    {
+      "file": "ALC-ADR-2_000235.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        688020,
+        68778,
+        37285,
+        166288,
+        1168
+      ],
+      "time_seconds": 113.6
+    },
+    {
+      "file": "ALC-ADR-2_000236.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        342338,
+        172978,
+        67139,
+        67478,
+        3262
+      ],
+      "time_seconds": 93.3
+    },
+    {
+      "file": "ALC-ADR-2_000237.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        878199,
+        99430,
+        44727,
+        114576,
+        16054
+      ],
+      "time_seconds": 99.9
+    },
+    {
+      "file": "ALC-ADR-2_000238.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        656847,
+        247069,
+        97537,
+        129040,
+        0
+      ],
+      "time_seconds": 141.9
+    },
+    {
+      "file": "ALC-ADR-2_000239.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        348979,
+        107881,
+        26207,
+        94057,
+        0
+      ],
+      "time_seconds": 90.6
+    },
+    {
+      "file": "ALC-ADR-2_000240.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        847180,
+        141940,
+        21878,
+        154864,
+        0
+      ],
+      "time_seconds": 105.7
+    },
+    {
+      "file": "ALC-ADR-2_000241.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        401862,
+        92824,
+        15195,
+        34266,
+        0
+      ],
+      "time_seconds": 31.5
+    },
+    {
+      "file": "ALC-ADR-2_000242.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        902681,
+        216485,
+        3306,
+        8075,
+        0
+      ],
+      "time_seconds": 64.4
+    },
+    {
+      "file": "ALC-ADR-2_000243.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        10867,
+        345,
+        669,
+        6386,
+        0
+      ],
+      "time_seconds": 1.0
+    },
+    {
+      "file": "ALC-ADR-2_000244.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        17792,
+        6892,
+        3233,
+        682,
+        0
+      ],
+      "time_seconds": 0.8
+    },
+    {
+      "file": "ALC-ADR-2_000245.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        827469,
+        347910,
+        445938,
+        610974,
+        12573
+      ],
+      "time_seconds": 589.3
+    },
+    {
+      "file": "ALC-ADR-2_000246.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        1815573,
+        119850,
+        87914,
+        143091,
+        4244
+      ],
+      "time_seconds": 156.9
+    },
+    {
+      "file": "ALC-ADR-2_000247.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        156589,
+        300585,
+        157223,
+        15991,
+        0
+      ],
+      "time_seconds": 133.1
+    },
+    {
+      "file": "ALC-ADR-2_000250.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        881668,
+        220196,
+        246150,
+        424077,
+        3232
+      ],
+      "time_seconds": 248.1
+    },
+    {
+      "file": "ALC-ADR-2_000251.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        87351,
+        51471,
+        114159,
+        418889,
+        0
+      ],
+      "time_seconds": 196.0
+    },
+    {
+      "file": "ALC-ADR-2_000252.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        209625,
+        257821,
+        186287,
+        669404,
+        19161
+      ],
+      "time_seconds": 334.9
+    },
+    {
+      "file": "ALC-ADR-2_000253.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        128995,
+        162463,
+        247250,
+        524475,
+        16630
+      ],
+      "time_seconds": 371.4
+    },
+    {
+      "file": "ALC-ADR-2_000254.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        494730,
+        187512,
+        275970,
+        776989,
+        18548
+      ],
+      "time_seconds": 488.5
+    },
+    {
+      "file": "ALC-ADR-2_000255.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        4999,
+        2225,
+        22,
+        0,
+        0
+      ],
+      "time_seconds": 0.6
+    },
+    {
+      "file": "ALC-ADR-2_000256.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1305064,
+        183264,
+        153480,
+        537973,
+        0
+      ],
+      "time_seconds": 389.2
+    },
+    {
+      "file": "ALC-ADR-2_000257.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1968777,
+        49716,
+        15956,
+        76180,
+        4719
+      ],
+      "time_seconds": 140.4
+    },
+    {
+      "file": "ALC-ADR-2_000258.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        646558,
+        11665,
+        1416,
+        1027,
+        0
+      ],
+      "time_seconds": 42.2
+    },
+    {
+      "file": "ALC-ADR-2_000259.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        567549,
+        49867,
+        51523,
+        119475,
+        0
+      ],
+      "time_seconds": 135.1
+    },
+    {
+      "file": "ALC-ADR-2_000260.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        628452,
+        1835,
+        166,
+        1024,
+        0
+      ],
+      "time_seconds": 39.6
+    },
+    {
+      "file": "ALC-ADR-2_000261.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        176814,
+        260654,
+        93515,
+        83525,
+        197
+      ],
+      "time_seconds": 98.8
+    },
+    {
+      "file": "ALC-ADR-2_000262.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        361395,
+        52932,
+        3683,
+        10377,
+        0
+      ],
+      "time_seconds": 20.9
+    },
+    {
+      "file": "ALC-ADR-2_000263.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        291661,
+        67424,
+        16147,
+        15825,
+        0
+      ],
+      "time_seconds": 19.8
+    },
+    {
+      "file": "ALC-ADR-2_000264.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        903671,
+        196951,
+        29766,
+        50858,
+        0
+      ],
+      "time_seconds": 87.5
+    },
+    {
+      "file": "ALC-ADR-2_000265.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        910990,
+        221064,
+        43170,
+        71632,
+        0
+      ],
+      "time_seconds": 110.0
+    },
+    {
+      "file": "ALC-ADR-2_000266.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        168832,
+        191779,
+        41005,
+        99839,
+        0
+      ],
+      "time_seconds": 46.2
+    },
+    {
+      "file": "ALC-ADR-2_000267.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        201706,
+        60159,
+        1131,
+        0,
+        0
+      ],
+      "time_seconds": 17.0
+    },
+    {
+      "file": "ALC-ADR-2_000268.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        115330,
+        8137,
+        5077,
+        27553,
+        21495
+      ],
+      "time_seconds": 8.7
+    },
+    {
+      "file": "ALC-ADR-2_000269.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        48848,
+        10174,
+        18016,
+        34739,
+        255
+      ],
+      "time_seconds": 6.5
+    },
+    {
+      "file": "ALC-ADR-2_000270.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        5193,
+        2561,
+        4059,
+        8619,
+        0
+      ],
+      "time_seconds": 1.2
+    },
+    {
+      "file": "ALC-ADR-2_000271.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        860509,
+        275208,
+        52110,
+        130826,
+        0
+      ],
+      "time_seconds": 173.2
+    },
+    {
+      "file": "ALC-ADR-2_000272.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        931669,
+        348797,
+        24033,
+        51843,
+        0
+      ],
+      "time_seconds": 139.6
+    },
+    {
+      "file": "ALC-ADR-2_000273.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        1294330,
+        56116,
+        39566,
+        101579,
+        25178
+      ],
+      "time_seconds": 121.4
+    },
+    {
+      "file": "ALC-ADR-2_000274.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        484363,
+        260867,
+        311524,
+        601200,
+        62351
+      ],
+      "time_seconds": 376.2
+    },
+    {
+      "file": "ALC-ADR-2_000275.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        404902,
+        160283,
+        343133,
+        847460,
+        40059
+      ],
+      "time_seconds": 515.7
+    },
+    {
+      "file": "ALC-ADR-2_000277.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        2163,
+        45,
+        20,
+        35,
+        0
+      ],
+      "time_seconds": 0.2
+    },
+    {
+      "file": "ALC-ADR-2_000278.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        227367,
+        215634,
+        115566,
+        81027,
+        78410
+      ],
+      "time_seconds": 77.7
+    },
+    {
+      "file": "ALC-ADR-2_000279.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        327097,
+        300163,
+        368065,
+        951371,
+        117298
+      ],
+      "time_seconds": 533.0
+    },
+    {
+      "file": "ALC-ADR-2_000280.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        479353,
+        156032,
+        257326,
+        871295,
+        22366
+      ],
+      "time_seconds": 351.1
+    },
+    {
+      "file": "ALC-ADR-2_000281.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        774840,
+        165719,
+        146411,
+        553448,
+        155484
+      ],
+      "time_seconds": 308.1
+    },
+    {
+      "file": "ALC-ADR-2_000282.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        298641,
+        344602,
+        380458,
+        317792,
+        3515
+      ],
+      "time_seconds": 399.3
+    },
+    {
+      "file": "ALC-ADR-2_000283.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        10753,
+        50885,
+        44853,
+        15480,
+        0
+      ],
+      "time_seconds": 20.3
+    },
+    {
+      "file": "ALC-ADR-2_000284.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        31617,
+        42355,
+        34553,
+        6324,
+        0
+      ],
+      "time_seconds": 21.7
+    },
+    {
+      "file": "ALC-ADR-2_000285.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        282250,
+        166742,
+        71283,
+        4041,
+        0
+      ],
+      "time_seconds": 48.4
+    },
+    {
+      "file": "ALC-ADR-2_000286.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        801529,
+        493575,
+        326133,
+        497341,
+        0
+      ],
+      "time_seconds": 488.3
+    },
+    {
+      "file": "ALC-ADR-2_000287.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        543172,
+        416707,
+        377020,
+        181152,
+        0
+      ],
+      "time_seconds": 277.0
+    },
+    {
+      "file": "ALC-ADR-2_000288.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        34305,
+        75055,
+        20724,
+        11044,
+        0
+      ],
+      "time_seconds": 20.7
+    },
+    {
+      "file": "ALC-ADR-2_000290.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        9021,
+        13916,
+        31107,
+        45956,
+        0
+      ],
+      "time_seconds": 41.1
+    },
+    {
+      "file": "ALC-ADR-2_000291.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        10482,
+        3383,
+        6101,
+        78729,
+        1305
+      ],
+      "time_seconds": 14.7
+    },
+    {
+      "file": "ALC-ADR-2_000292.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        9575,
+        3934,
+        4348,
+        71517,
+        0
+      ],
+      "time_seconds": 10.1
+    },
+    {
+      "file": "ALC-ADR-2_000294.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        688379,
+        207354,
+        568284,
+        742890,
+        24941
+      ],
+      "time_seconds": 571.7
+    },
+    {
+      "file": "ALC-ADR-2_000295.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        572497,
+        119715,
+        416932,
+        1166103,
+        37
+      ],
+      "time_seconds": 1099.3
+    },
+    {
+      "file": "ALC-ADR-2_000296.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        241709,
+        82934,
+        152499,
+        97992,
+        550
+      ],
+      "time_seconds": 126.5
+    },
+    {
+      "file": "ALC-ADR-2_000297.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        206767,
+        187916,
+        651779,
+        1263542,
+        0
+      ],
+      "time_seconds": 1025.4
+    },
+    {
+      "file": "ALC-ADR-2_000298.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        74112,
+        57945,
+        113903,
+        268952,
+        0
+      ],
+      "time_seconds": 143.3
+    },
+    {
+      "file": "ALC-ADR-2_000299.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        14271,
+        1225,
+        2578,
+        9707,
+        0
+      ],
+      "time_seconds": 1.8
+    },
+    {
+      "file": "ALC-ADR-2_000300.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        2811,
+        2787,
+        6587,
+        55191,
+        0
+      ],
+      "time_seconds": 7.6
+    },
+    {
+      "file": "ALC-ADR-2_000301.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        416307,
+        423698,
+        490600,
+        850212,
+        39776
+      ],
+      "time_seconds": 617.9
+    },
+    {
+      "file": "ALC-ADR-2_000302.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        596053,
+        518264,
+        329304,
+        752003,
+        256
+      ],
+      "time_seconds": 605.7
+    },
+    {
+      "file": "ALC-ADR-2_000303.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        81209,
+        135160,
+        224310,
+        166595,
+        0
+      ],
+      "time_seconds": 172.2
+    },
+    {
+      "file": "ALC-ADR-2_000304.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        343048,
+        29972,
+        54353,
+        160808,
+        502
+      ],
+      "time_seconds": 119.1
+    },
+    {
+      "file": "ALC-ADR-2_000306.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        45062,
+        31293,
+        59816,
+        404796,
+        6987
+      ],
+      "time_seconds": 90.0
+    },
+    {
+      "file": "ALC-ADR-2_000307.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        54747,
+        72287,
+        259888,
+        1199718,
+        0
+      ],
+      "time_seconds": 546.7
+    },
+    {
+      "file": "ALC-ADR-2_000308.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        107654,
+        106759,
+        364480,
+        1371332,
+        0
+      ],
+      "time_seconds": 1221.2
+    },
+    {
+      "file": "ALC-ADR-2_000309.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        1074,
+        1415,
+        4270,
+        115904,
+        0
+      ],
+      "time_seconds": 9.8
+    },
+    {
+      "file": "ALC-ADR-2_000310.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        36217,
+        32928,
+        137345,
+        241096,
+        0
+      ],
+      "time_seconds": 155.6
+    },
+    {
+      "file": "ALC-ADR-2_000311.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        160064,
+        242339,
+        614061,
+        1305993,
+        0
+      ],
+      "time_seconds": 1173.1
+    },
+    {
+      "file": "ALC-ADR-2_000312.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        97366,
+        95249,
+        220077,
+        569125,
+        0
+      ],
+      "time_seconds": 576.7
+    },
+    {
+      "file": "ALC-ADR-2_000314.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        1855,
+        957,
+        2542,
+        38005,
+        0
+      ],
+      "time_seconds": 6.2
+    },
+    {
+      "file": "ALC-ADR-2_000315.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        525172,
+        120710,
+        194746,
+        1094602,
+        0
+      ],
+      "time_seconds": 638.0
+    },
+    {
+      "file": "ALC-ADR-2_000316.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        398556,
+        80642,
+        163277,
+        221259,
+        54537
+      ],
+      "time_seconds": 220.9
+    },
+    {
+      "file": "ALC-ADR-2_000318.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        464676,
+        83028,
+        95789,
+        307360,
+        21758
+      ],
+      "time_seconds": 111.1
+    },
+    {
+      "file": "ALC-ADR-2_000320.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        8169,
+        69,
+        0,
+        833,
+        0
+      ],
+      "time_seconds": 0.7
+    },
+    {
+      "file": "ALC-ADR-2_000321.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        376071,
+        223147,
+        348564,
+        730981,
+        0
+      ],
+      "time_seconds": 663.3
+    },
+    {
+      "file": "ALC-ADR-2_000322.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        24090,
+        59734,
+        14931,
+        1245,
+        0
+      ],
+      "time_seconds": 6.3
+    },
+    {
+      "file": "ALC-ADR-2_000323.laz",
+      "status": "OK",
+      "tiles": 27,
+      "class_counts": [
+        598383,
+        255397,
+        235809,
+        1215010,
+        3952
+      ],
+      "time_seconds": 825.7
+    },
+    {
+      "file": "ALC-ADR-2_000324.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        255804,
+        95314,
+        102033,
+        293405,
+        0
+      ],
+      "time_seconds": 208.5
+    },
+    {
+      "file": "ALC-ADR-2_000325.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        11513,
+        6111,
+        25541,
+        137845,
+        0
+      ],
+      "time_seconds": 59.6
+    },
+    {
+      "file": "ALC-ADR-2_000326.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        667319,
+        9980,
+        76,
+        10338,
+        0
+      ],
+      "time_seconds": 32.7
+    },
+    {
+      "file": "ALC-ADR-2_000328.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        537742,
+        88887,
+        68410,
+        999,
+        0
+      ],
+      "time_seconds": 51.2
+    },
+    {
+      "file": "ALC-ADR-2_000329.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1884021,
+        43338,
+        5713,
+        65,
+        0
+      ],
+      "time_seconds": 98.7
+    },
+    {
+      "file": "ALC-ADR-2_000330.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        532075,
+        550,
+        1,
+        0,
+        0
+      ],
+      "time_seconds": 15.0
+    },
+    {
+      "file": "ALC-ADR-2_000331.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        1489026,
+        61215,
+        13994,
+        21,
+        0
+      ],
+      "time_seconds": 92.6
+    },
+    {
+      "file": "ALC-ADR-2_000333.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        305360,
+        613183,
+        14410,
+        3993,
+        0
+      ],
+      "time_seconds": 85.5
+    },
+    {
+      "file": "ALC-ADR-2_000335.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        711258,
+        538698,
+        13805,
+        761,
+        0
+      ],
+      "time_seconds": 119.5
+    },
+    {
+      "file": "ALC-ADR-2_000336.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1025243,
+        295228,
+        126222,
+        136220,
+        0
+      ],
+      "time_seconds": 152.3
+    },
+    {
+      "file": "ALC-ADR-2_000337.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        16237,
+        31,
+        1,
+        0,
+        0
+      ],
+      "time_seconds": 0.9
+    },
+    {
+      "file": "ALC-ADR-2_000338.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1515777,
+        427266,
+        73891,
+        10370,
+        0
+      ],
+      "time_seconds": 172.0
+    },
+    {
+      "file": "ALC-ADR-2_000339.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        764754,
+        348307,
+        43645,
+        5044,
+        0
+      ],
+      "time_seconds": 78.1
+    },
+    {
+      "file": "ALC-ADR-2_000340.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        498155,
+        226938,
+        58332,
+        26864,
+        0
+      ],
+      "time_seconds": 75.7
+    },
+    {
+      "file": "ALC-ADR-2_000341.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        9133,
+        14060,
+        10,
+        0,
+        0
+      ],
+      "time_seconds": 1.6
+    },
+    {
+      "file": "ALC-ADR-2_000342.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        987682,
+        517275,
+        100891,
+        36136,
+        0
+      ],
+      "time_seconds": 131.3
+    },
+    {
+      "file": "ALC-ADR-2_000343.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        515,
+        716,
+        55,
+        4,
+        0
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000344.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        867657,
+        244133,
+        9363,
+        2901,
+        0
+      ],
+      "time_seconds": 83.5
+    },
+    {
+      "file": "ALC-ADR-2_000345.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        43392,
+        14609,
+        27160,
+        121,
+        0
+      ],
+      "time_seconds": 8.2
+    },
+    {
+      "file": "ALC-ADR-2_000346.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        138837,
+        410,
+        7,
+        0,
+        0
+      ],
+      "time_seconds": 4.7
+    },
+    {
+      "file": "ALC-ADR-2_000347.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        1740189,
+        6416,
+        344,
+        0,
+        0
+      ],
+      "time_seconds": 72.8
+    },
+    {
+      "file": "ALC-ADR-2_000348.laz",
+      "status": "OK",
+      "tiles": 4,
+      "class_counts": [
+        268734,
+        358,
+        2,
+        0,
+        0
+      ],
+      "time_seconds": 11.0
+    },
+    {
+      "file": "ALC-ADR-2_000349.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        1670375,
+        66166,
+        31050,
+        77,
+        0
+      ],
+      "time_seconds": 100.9
+    },
+    {
+      "file": "ALC-ADR-2_000350.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        1544652,
+        92102,
+        25872,
+        1213,
+        0
+      ],
+      "time_seconds": 85.4
+    },
+    {
+      "file": "ALC-ADR-2_000351.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        8710,
+        130,
+        0,
+        0,
+        0
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000352.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        1869168,
+        56640,
+        1713,
+        0,
+        0
+      ],
+      "time_seconds": 84.3
+    },
+    {
+      "file": "ALC-ADR-2_000353.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        859677,
+        56597,
+        37784,
+        258503,
+        0
+      ],
+      "time_seconds": 109.0
+    },
+    {
+      "file": "ALC-ADR-2_000354.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        865356,
+        11979,
+        5028,
+        1509,
+        0
+      ],
+      "time_seconds": 50.1
+    },
+    {
+      "file": "ALC-ADR-2_000355.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        532197,
+        9809,
+        81,
+        3,
+        0
+      ],
+      "time_seconds": 31.8
+    },
+    {
+      "file": "ALC-ADR-2_000357.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1198455,
+        232828,
+        227410,
+        324460,
+        0
+      ],
+      "time_seconds": 252.5
+    },
+    {
+      "file": "ALC-ADR-2_000358.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        433368,
+        431756,
+        155439,
+        208034,
+        0
+      ],
+      "time_seconds": 184.5
+    },
+    {
+      "file": "ALC-ADR-2_000360.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        1842566,
+        32626,
+        23262,
+        178548,
+        0
+      ],
+      "time_seconds": 137.0
+    },
+    {
+      "file": "ALC-ADR-2_000361.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        3386,
+        101,
+        0,
+        0,
+        0
+      ],
+      "time_seconds": 0.5
+    },
+    {
+      "file": "ALC-ADR-2_000362.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        1255342,
+        8271,
+        1569,
+        26713,
+        0
+      ],
+      "time_seconds": 74.8
+    },
+    {
+      "file": "ALC-ADR-2_000363.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        109369,
+        5527,
+        4643,
+        20658,
+        0
+      ],
+      "time_seconds": 8.1
+    },
+    {
+      "file": "ALC-ADR-2_000365.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        530918,
+        113534,
+        101589,
+        111408,
+        34755
+      ],
+      "time_seconds": 90.5
+    },
+    {
+      "file": "ALC-ADR-2_000366.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        1112146,
+        68150,
+        69063,
+        93150,
+        1916
+      ],
+      "time_seconds": 91.9
+    },
+    {
+      "file": "ALC-ADR-2_000367.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        14931,
+        1813,
+        572,
+        1680,
+        0
+      ],
+      "time_seconds": 1.1
+    },
+    {
+      "file": "ALC-ADR-2_000368.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1088630,
+        201016,
+        234135,
+        576385,
+        145436
+      ],
+      "time_seconds": 350.0
+    },
+    {
+      "file": "ALC-ADR-2_000370.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        233581,
+        289302,
+        118422,
+        220293,
+        13141
+      ],
+      "time_seconds": 149.3
+    },
+    {
+      "file": "ALC-ADR-2_000371.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        41306,
+        2748,
+        4201,
+        8299,
+        5529
+      ],
+      "time_seconds": 2.2
+    },
+    {
+      "file": "ALC-ADR-2_000372.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        227539,
+        782451,
+        319426,
+        278296,
+        3250
+      ],
+      "time_seconds": 387.3
+    },
+    {
+      "file": "ALC-ADR-2_000375.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        99929,
+        906419,
+        511693,
+        479025,
+        0
+      ],
+      "time_seconds": 510.4
+    },
+    {
+      "file": "ALC-ADR-2_000376.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        15519,
+        103717,
+        92770,
+        205056,
+        0
+      ],
+      "time_seconds": 119.5
+    },
+    {
+      "file": "ALC-ADR-2_000377.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        8286,
+        46718,
+        136305,
+        200643,
+        0
+      ],
+      "time_seconds": 65.6
+    },
+    {
+      "file": "ALC-ADR-2_000378.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        728242,
+        441343,
+        368126,
+        297611,
+        0
+      ],
+      "time_seconds": 417.4
+    },
+    {
+      "file": "ALC-ADR-2_000379.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        680514,
+        75019,
+        127147,
+        416492,
+        24937
+      ],
+      "time_seconds": 167.7
+    },
+    {
+      "file": "ALC-ADR-2_000380.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        1014,
+        7,
+        18,
+        0,
+        2460
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000381.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1109668,
+        138773,
+        159193,
+        581231,
+        78984
+      ],
+      "time_seconds": 323.4
+    },
+    {
+      "file": "ALC-ADR-2_000383.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        333525,
+        71401,
+        115960,
+        345917,
+        11336
+      ],
+      "time_seconds": 196.2
+    },
+    {
+      "file": "ALC-ADR-2_000384.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        27613,
+        2449,
+        7632,
+        50734,
+        15683
+      ],
+      "time_seconds": 8.9
+    },
+    {
+      "file": "ALC-ADR-2_000385.laz",
+      "status": "OK",
+      "tiles": 10,
+      "class_counts": [
+        257830,
+        35454,
+        55527,
+        246694,
+        14269
+      ],
+      "time_seconds": 89.5
+    },
+    {
+      "file": "ALC-ADR-2_000386.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        839547,
+        175903,
+        123265,
+        338185,
+        37596
+      ],
+      "time_seconds": 155.5
+    },
+    {
+      "file": "ALC-ADR-2_000387.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        955188,
+        196279,
+        241277,
+        337685,
+        0
+      ],
+      "time_seconds": 262.4
+    },
+    {
+      "file": "ALC-ADR-2_000388.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        166393,
+        63973,
+        86543,
+        157701,
+        11773
+      ],
+      "time_seconds": 72.2
+    },
+    {
+      "file": "ALC-ADR-2_000389.laz",
+      "status": "OK",
+      "tiles": 4,
+      "class_counts": [
+        63142,
+        17711,
+        16183,
+        15429,
+        28274
+      ],
+      "time_seconds": 15.3
+    },
+    {
+      "file": "ALC-ADR-2_000390.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        1094441,
+        179980,
+        150505,
+        192324,
+        161624
+      ],
+      "time_seconds": 178.1
+    },
+    {
+      "file": "ALC-ADR-2_000391.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        746283,
+        196907,
+        194062,
+        249434,
+        371509
+      ],
+      "time_seconds": 230.4
+    },
+    {
+      "file": "ALC-ADR-2_000393.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        520999,
+        147902,
+        208079,
+        535113,
+        398334
+      ],
+      "time_seconds": 298.5
+    },
+    {
+      "file": "ALC-ADR-2_000394.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        5066,
+        934,
+        3166,
+        6976,
+        0
+      ],
+      "time_seconds": 1.3
+    },
+    {
+      "file": "ALC-ADR-2_000395.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        88314,
+        23744,
+        67228,
+        114352,
+        22328
+      ],
+      "time_seconds": 25.0
+    },
+    {
+      "file": "ALC-ADR-2_000396.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        434791,
+        220056,
+        423148,
+        536250,
+        144215
+      ],
+      "time_seconds": 384.1
+    },
+    {
+      "file": "ALC-ADR-2_000397.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        526139,
+        113242,
+        209270,
+        438912,
+        241437
+      ],
+      "time_seconds": 270.1
+    },
+    {
+      "file": "ALC-ADR-2_000398.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        201861,
+        67063,
+        63572,
+        199386,
+        76194
+      ],
+      "time_seconds": 74.9
+    },
+    {
+      "file": "ALC-ADR-2_000399.laz",
+      "status": "OK",
+      "tiles": 14,
+      "class_counts": [
+        483974,
+        151649,
+        126015,
+        212604,
+        189131
+      ],
+      "time_seconds": 161.1
+    },
+    {
+      "file": "ALC-ADR-2_000400.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        501562,
+        460709,
+        96235,
+        22322,
+        0
+      ],
+      "time_seconds": 95.1
+    },
+    {
+      "file": "ALC-ADR-2_000401.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        465743,
+        325240,
+        78966,
+        81222,
+        0
+      ],
+      "time_seconds": 104.2
+    },
+    {
+      "file": "ALC-ADR-2_000402.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        669489,
+        352957,
+        51698,
+        114413,
+        0
+      ],
+      "time_seconds": 110.9
+    },
+    {
+      "file": "ALC-ADR-2_000403.laz",
+      "status": "OK",
+      "tiles": 9,
+      "class_counts": [
+        384074,
+        157380,
+        15224,
+        47731,
+        180
+      ],
+      "time_seconds": 52.1
+    },
+    {
+      "file": "ALC-ADR-2_000404.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        527315,
+        109898,
+        136491,
+        244310,
+        292280
+      ],
+      "time_seconds": 157.4
+    },
+    {
+      "file": "ALC-ADR-2_000405.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        174870,
+        36226,
+        56163,
+        142658,
+        191034
+      ],
+      "time_seconds": 55.8
+    },
+    {
+      "file": "ALC-ADR-2_000406.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        320826,
+        51123,
+        88213,
+        125485,
+        405626
+      ],
+      "time_seconds": 63.5
+    },
+    {
+      "file": "ALC-ADR-2_000407.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        340976,
+        43203,
+        50432,
+        175641,
+        343303
+      ],
+      "time_seconds": 74.7
+    },
+    {
+      "file": "ALC-ADR-2_000408.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        94143,
+        23934,
+        20935,
+        35426,
+        149730
+      ],
+      "time_seconds": 23.1
+    },
+    {
+      "file": "ALC-ADR-2_000409.laz",
+      "status": "OK",
+      "tiles": 17,
+      "class_counts": [
+        381563,
+        67014,
+        100394,
+        250034,
+        565113
+      ],
+      "time_seconds": 127.3
+    },
+    {
+      "file": "ALC-ADR-2_000410.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        2419,
+        149,
+        225,
+        422,
+        1549
+      ],
+      "time_seconds": 0.2
+    },
+    {
+      "file": "ALC-ADR-2_000411.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        584866,
+        165002,
+        219554,
+        314126,
+        466044
+      ],
+      "time_seconds": 166.4
+    },
+    {
+      "file": "ALC-ADR-2_000412.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        753767,
+        163708,
+        153718,
+        529743,
+        205817
+      ],
+      "time_seconds": 166.4
+    },
+    {
+      "file": "ALC-ADR-2_000413.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        328480,
+        308289,
+        739011,
+        500209,
+        0
+      ],
+      "time_seconds": 438.1
+    },
+    {
+      "file": "ALC-ADR-2_000414.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        2545,
+        145,
+        2,
+        0,
+        0
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000415.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        506294,
+        351153,
+        849885,
+        75850,
+        0
+      ],
+      "time_seconds": 408.9
+    },
+    {
+      "file": "ALC-ADR-2_000416.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        10030,
+        9011,
+        4681,
+        0,
+        0
+      ],
+      "time_seconds": 1.8
+    },
+    {
+      "file": "ALC-ADR-2_000417.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        640640,
+        109881,
+        218,
+        0,
+        0
+      ],
+      "time_seconds": 28.6
+    },
+    {
+      "file": "ALC-ADR-2_000418.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        1128667,
+        487109,
+        6961,
+        27290,
+        0
+      ],
+      "time_seconds": 142.0
+    },
+    {
+      "file": "ALC-ADR-2_000419.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        1808337,
+        131566,
+        577,
+        0,
+        0
+      ],
+      "time_seconds": 106.1
+    },
+    {
+      "file": "ALC-ADR-2_000420.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        37407,
+        16479,
+        2,
+        0,
+        0
+      ],
+      "time_seconds": 2.4
+    },
+    {
+      "file": "ALC-ADR-2_000421.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        1517787,
+        353579,
+        2793,
+        0,
+        0
+      ],
+      "time_seconds": 112.8
+    },
+    {
+      "file": "ALC-ADR-2_000422.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        712497,
+        167816,
+        3222,
+        0,
+        0
+      ],
+      "time_seconds": 43.3
+    },
+    {
+      "file": "ALC-ADR-2_000423.laz",
+      "status": "OK",
+      "tiles": 13,
+      "class_counts": [
+        768104,
+        201187,
+        4365,
+        0,
+        0
+      ],
+      "time_seconds": 58.1
+    },
+    {
+      "file": "ALC-ADR-2_000424.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        1177414,
+        498857,
+        55473,
+        51010,
+        0
+      ],
+      "time_seconds": 148.6
+    },
+    {
+      "file": "ALC-ADR-2_000425.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        911859,
+        529759,
+        251442,
+        203284,
+        3402
+      ],
+      "time_seconds": 277.3
+    },
+    {
+      "file": "ALC-ADR-2_000426.laz",
+      "status": "OK",
+      "tiles": 4,
+      "class_counts": [
+        180869,
+        18028,
+        0,
+        0,
+        0
+      ],
+      "time_seconds": 7.3
+    },
+    {
+      "file": "ALC-ADR-2_000427.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        103070,
+        15331,
+        63,
+        0,
+        0
+      ],
+      "time_seconds": 4.5
+    },
+    {
+      "file": "ALC-ADR-2_000428.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        1076071,
+        136782,
+        550,
+        0,
+        0
+      ],
+      "time_seconds": 49.9
+    },
+    {
+      "file": "ALC-ADR-2_000429.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        1265316,
+        127394,
+        114991,
+        267734,
+        1861
+      ],
+      "time_seconds": 214.7
+    },
+    {
+      "file": "ALC-ADR-2_000430.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        751151,
+        62537,
+        894,
+        0,
+        0
+      ],
+      "time_seconds": 42.1
+    },
+    {
+      "file": "ALC-ADR-2_000431.laz",
+      "status": "OK",
+      "tiles": 12,
+      "class_counts": [
+        729583,
+        120104,
+        9,
+        0,
+        0
+      ],
+      "time_seconds": 34.1
+    },
+    {
+      "file": "ALC-ADR-2_000432.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        49137,
+        6430,
+        7060,
+        1821,
+        0
+      ],
+      "time_seconds": 4.0
+    },
+    {
+      "file": "ALC-ADR-2_000433.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1430315,
+        169823,
+        221354,
+        184938,
+        0
+      ],
+      "time_seconds": 182.2
+    },
+    {
+      "file": "ALC-ADR-2_000434.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        91851,
+        1674,
+        1,
+        0,
+        0
+      ],
+      "time_seconds": 3.7
+    },
+    {
+      "file": "ALC-ADR-2_000435.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1261941,
+        734909,
+        684,
+        9,
+        0
+      ],
+      "time_seconds": 153.0
+    },
+    {
+      "file": "ALC-ADR-2_000436.laz",
+      "status": "OK",
+      "tiles": 24,
+      "class_counts": [
+        1784769,
+        50857,
+        121,
+        0,
+        334
+      ],
+      "time_seconds": 72.5
+    },
+    {
+      "file": "ALC-ADR-2_000437.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        396876,
+        25595,
+        5,
+        0,
+        0
+      ],
+      "time_seconds": 19.9
+    },
+    {
+      "file": "ALC-ADR-2_000438.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        9933,
+        7628,
+        9,
+        0,
+        0
+      ],
+      "time_seconds": 0.6
+    },
+    {
+      "file": "ALC-ADR-2_000439.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        1326503,
+        10303,
+        158,
+        0,
+        0
+      ],
+      "time_seconds": 56.4
+    },
+    {
+      "file": "ALC-ADR-2_000440.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        15332,
+        177,
+        0,
+        0,
+        0
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000441.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        612797,
+        253965,
+        360573,
+        591713,
+        13612
+      ],
+      "time_seconds": 394.9
+    },
+    {
+      "file": "ALC-ADR-2_000442.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        421001,
+        29623,
+        159282,
+        309328,
+        0
+      ],
+      "time_seconds": 161.9
+    },
+    {
+      "file": "ALC-ADR-2_000443.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        339064,
+        48280,
+        188257,
+        627340,
+        1508
+      ],
+      "time_seconds": 347.1
+    },
+    {
+      "file": "ALC-ADR-2_000444.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        359788,
+        43645,
+        317580,
+        858199,
+        0
+      ],
+      "time_seconds": 464.4
+    },
+    {
+      "file": "ALC-ADR-2_000445.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        48236,
+        5714,
+        41977,
+        272711,
+        0
+      ],
+      "time_seconds": 103.4
+    },
+    {
+      "file": "ALC-ADR-2_000447.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        740973,
+        541749,
+        191582,
+        340845,
+        0
+      ],
+      "time_seconds": 305.9
+    },
+    {
+      "file": "ALC-ADR-2_000448.laz",
+      "status": "OK",
+      "tiles": 14,
+      "class_counts": [
+        706120,
+        295679,
+        32582,
+        636,
+        0
+      ],
+      "time_seconds": 90.7
+    },
+    {
+      "file": "ALC-ADR-2_000449.laz",
+      "status": "OK",
+      "tiles": 4,
+      "class_counts": [
+        134495,
+        127301,
+        480,
+        0,
+        0
+      ],
+      "time_seconds": 14.4
+    },
+    {
+      "file": "ALC-ADR-2_000451.laz",
+      "status": "OK",
+      "tiles": 7,
+      "class_counts": [
+        258525,
+        58494,
+        28803,
+        18009,
+        0
+      ],
+      "time_seconds": 37.1
+    },
+    {
+      "file": "ALC-ADR-2_000453.laz",
+      "status": "OK",
+      "tiles": 19,
+      "class_counts": [
+        686991,
+        113061,
+        133278,
+        122413,
+        482003
+      ],
+      "time_seconds": 116.4
+    },
+    {
+      "file": "ALC-ADR-2_000454.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        198030,
+        35053,
+        48902,
+        136236,
+        207676
+      ],
+      "time_seconds": 71.5
+    },
+    {
+      "file": "ALC-ADR-2_000456.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        20713,
+        3772,
+        13625,
+        32594,
+        46316
+      ],
+      "time_seconds": 7.7
+    },
+    {
+      "file": "ALC-ADR-2_000457.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        693265,
+        151576,
+        187776,
+        196375,
+        821867
+      ],
+      "time_seconds": 178.1
+    },
+    {
+      "file": "ALC-ADR-2_000458.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        588292,
+        77157,
+        65461,
+        104702,
+        567043
+      ],
+      "time_seconds": 78.4
+    },
+    {
+      "file": "ALC-ADR-2_000459.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        11231,
+        1435,
+        3609,
+        13378,
+        22409
+      ],
+      "time_seconds": 4.3
+    },
+    {
+      "file": "ALC-ADR-2_000461.laz",
+      "status": "OK",
+      "tiles": 9,
+      "class_counts": [
+        119442,
+        11037,
+        12615,
+        19447,
+        510274
+      ],
+      "time_seconds": 37.7
+    },
+    {
+      "file": "ALC-ADR-2_000462.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        724018,
+        58779,
+        82511,
+        166324,
+        825376
+      ],
+      "time_seconds": 132.4
+    },
+    {
+      "file": "ALC-ADR-2_000463.laz",
+      "status": "OK",
+      "tiles": 20,
+      "class_counts": [
+        545553,
+        45120,
+        61047,
+        147837,
+        505773
+      ],
+      "time_seconds": 82.0
+    },
+    {
+      "file": "ALC-ADR-2_000464.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        23267,
+        2362,
+        1555,
+        853,
+        651
+      ],
+      "time_seconds": 1.2
+    },
+    {
+      "file": "ALC-ADR-2_000465.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        340131,
+        35483,
+        18403,
+        86562,
+        110571
+      ],
+      "time_seconds": 31.0
+    },
+    {
+      "file": "ALC-ADR-2_000466.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        902855,
+        117111,
+        136198,
+        353804,
+        560315
+      ],
+      "time_seconds": 152.2
+    },
+    {
+      "file": "ALC-ADR-2_000467.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        152762,
+        15290,
+        17927,
+        33240,
+        168934
+      ],
+      "time_seconds": 24.0
+    },
+    {
+      "file": "ALC-ADR-2_000468.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        36107,
+        2790,
+        3729,
+        3980,
+        55756
+      ],
+      "time_seconds": 3.7
+    },
+    {
+      "file": "ALC-ADR-2_000469.laz",
+      "status": "OK",
+      "tiles": 25,
+      "class_counts": [
+        532922,
+        68461,
+        97557,
+        198262,
+        1026384
+      ],
+      "time_seconds": 133.4
+    },
+    {
+      "file": "ALC-ADR-2_000471.laz",
+      "status": "OK",
+      "tiles": 18,
+      "class_counts": [
+        258045,
+        45326,
+        58326,
+        116045,
+        515031
+      ],
+      "time_seconds": 74.3
+    },
+    {
+      "file": "ALC-ADR-2_000473.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        264931,
+        48348,
+        89440,
+        168833,
+        556205
+      ],
+      "time_seconds": 80.7
+    },
+    {
+      "file": "ALC-ADR-2_000474.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        858691,
+        139334,
+        118358,
+        318867,
+        544338
+      ],
+      "time_seconds": 174.2
+    },
+    {
+      "file": "ALC-ADR-2_000475.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        318335,
+        31805,
+        19795,
+        36086,
+        0
+      ],
+      "time_seconds": 32.5
+    },
+    {
+      "file": "ALC-ADR-2_000476.laz",
+      "status": "OK",
+      "tiles": 3,
+      "class_counts": [
+        30760,
+        11175,
+        15223,
+        61212,
+        41217
+      ],
+      "time_seconds": 15.3
+    },
+    {
+      "file": "ALC-ADR-2_000477.laz",
+      "status": "OK",
+      "tiles": 21,
+      "class_counts": [
+        715851,
+        240418,
+        156092,
+        513027,
+        93693
+      ],
+      "time_seconds": 242.6
+    },
+    {
+      "file": "ALC-ADR-2_000478.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        400426,
+        125096,
+        185744,
+        703520,
+        124582
+      ],
+      "time_seconds": 273.3
+    },
+    {
+      "file": "ALC-ADR-2_000479.laz",
+      "status": "OK",
+      "tiles": 8,
+      "class_counts": [
+        277460,
+        40118,
+        47833,
+        44279,
+        114810
+      ],
+      "time_seconds": 38.1
+    },
+    {
+      "file": "ALC-ADR-2_000480.laz",
+      "status": "OK",
+      "tiles": 2,
+      "class_counts": [
+        34932,
+        13789,
+        6356,
+        22490,
+        0
+      ],
+      "time_seconds": 7.9
+    },
+    {
+      "file": "ALC-ADR-2_000481.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        1400957,
+        125665,
+        93494,
+        175931,
+        124938
+      ],
+      "time_seconds": 145.2
+    },
+    {
+      "file": "ALC-ADR-2_000482.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        530551,
+        67984,
+        39706,
+        134887,
+        24316
+      ],
+      "time_seconds": 72.6
+    },
+    {
+      "file": "ALC-ADR-2_000484.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        467,
+        37,
+        7,
+        347,
+        939
+      ],
+      "time_seconds": 0.4
+    },
+    {
+      "file": "ALC-ADR-2_000485.laz",
+      "status": "OK",
+      "tiles": 16,
+      "class_counts": [
+        450863,
+        108058,
+        139001,
+        361123,
+        136226
+      ],
+      "time_seconds": 136.5
+    },
+    {
+      "file": "ALC-ADR-2_000486.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        455714,
+        179008,
+        201112,
+        917193,
+        145697
+      ],
+      "time_seconds": 312.7
+    },
+    {
+      "file": "ALC-ADR-2_000487.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        63236,
+        32267,
+        32641,
+        34633,
+        20118
+      ],
+      "time_seconds": 17.4
+    },
+    {
+      "file": "ALC-ADR-2_000488.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        80174,
+        23946,
+        50045,
+        117461,
+        90109
+      ],
+      "time_seconds": 37.8
+    },
+    {
+      "file": "ALC-ADR-2_000489.laz",
+      "status": "OK",
+      "tiles": 22,
+      "class_counts": [
+        751229,
+        170230,
+        211130,
+        508589,
+        143090
+      ],
+      "time_seconds": 241.7
+    },
+    {
+      "file": "ALC-ADR-2_000490.laz",
+      "status": "OK",
+      "tiles": 17,
+      "class_counts": [
+        630502,
+        114753,
+        128976,
+        358507,
+        160129
+      ],
+      "time_seconds": 174.4
+    },
+    {
+      "file": "ALC-ADR-2_000491.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        18265,
+        7531,
+        353,
+        0,
+        0
+      ],
+      "time_seconds": 1.9
+    },
+    {
+      "file": "ALC-ADR-2_000492.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        485963,
+        53899,
+        27838,
+        36276,
+        423
+      ],
+      "time_seconds": 39.6
+    },
+    {
+      "file": "ALC-ADR-2_000493.laz",
+      "status": "OK",
+      "tiles": 26,
+      "class_counts": [
+        985316,
+        330279,
+        243072,
+        355062,
+        95428
+      ],
+      "time_seconds": 191.5
+    },
+    {
+      "file": "ALC-ADR-2_000494.laz",
+      "status": "OK",
+      "tiles": 1,
+      "class_counts": [
+        590,
+        921,
+        742,
+        11741,
+        0
+      ],
+      "time_seconds": 1.8
+    },
+    {
+      "file": "ALC-ADR-2_000495.laz",
+      "status": "OK",
+      "tiles": 11,
+      "class_counts": [
+        339594,
+        100031,
+        94899,
+        174556,
+        104788
+      ],
+      "time_seconds": 83.8
+    },
+    {
+      "file": "ALC-ADR-2_000496.laz",
+      "status": "OK",
+      "tiles": 17,
+      "class_counts": [
+        490381,
+        275445,
+        238516,
+        268794,
+        89766
+      ],
+      "time_seconds": 165.3
+    },
+    {
+      "file": "ALC-ADR-2_000497.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        617345,
+        242487,
+        318871,
+        432154,
+        184265
+      ],
+      "time_seconds": 245.5
+    },
+    {
+      "file": "ALC-ADR-2_000498.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        42634,
+        40128,
+        93786,
+        87638,
+        6797
+      ],
+      "time_seconds": 32.5
+    },
+    {
+      "file": "ALC-ADR-2_000499.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        81927,
+        36201,
+        82491,
+        108785,
+        5848
+      ],
+      "time_seconds": 34.3
+    },
+    {
+      "file": "ALC-ADR-2_000502.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        880799,
+        130563,
+        166681,
+        414141,
+        135259
+      ],
+      "time_seconds": 183.5
+    },
+    {
+      "file": "ALC-ADR-2_000507.laz",
+      "status": "OK",
+      "tiles": 15,
+      "class_counts": [
+        595548,
+        67643,
+        49620,
+        69953,
+        19762
+      ],
+      "time_seconds": 43.6
+    },
+    {
+      "file": "ALC-ADR-2_000508.laz",
+      "status": "OK",
+      "tiles": 5,
+      "class_counts": [
+        75571,
+        5834,
+        9410,
+        8896,
+        104774
+      ],
+      "time_seconds": 10.7
+    },
+    {
+      "file": "ALC-ADR-2_000510.laz",
+      "status": "OK",
+      "tiles": 6,
+      "class_counts": [
+        193336,
+        20979,
+        19762,
+        18786,
+        33129
+      ],
+      "time_seconds": 10.0
+    },
+    {
+      "file": "ALC-ADR-2_000512.laz",
+      "status": "OK",
+      "tiles": 23,
+      "class_counts": [
+        634803,
+        146823,
+        140609,
+        248428,
+        598355
+      ],
+      "time_seconds": 125.7
+    }
+  ]
+}
